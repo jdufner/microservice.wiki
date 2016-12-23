@@ -16,4 +16,5 @@ Im folgenden werden die Arbeitsschritte beschrieben um von Null auf Hundert eine
 * Elastic-Search, Logstash und Kibana (ELK-Stack) für das Logging und Analyse
 
 ## Aufbau des Repositories
-Das Repository hat zahlreiche [Branches](https://github.com/jdufner/microservice/branches/active). Jeder Branch repräsentiert einen Arbeitsstand auf dem ein oder mehrere neue Feature dazugekommen sind.
+Das Repository hat zahlreiche [Branches](https://github.com/jdufner/microservice/branches/active). Jeder Branch repräsentiert einen Arbeitsstand zu dem ein oder mehrere neue Feature dazugekommen sind. Jeder dieser Branches / Arbeitsstände kann ausgecheckt und laufen gelassen werden. Die Anleitung zum jeweiligen Arbeitsstand ist in der [readme.md](https://github.com/jdufner/microservice/readme.md) zu finden.
+
